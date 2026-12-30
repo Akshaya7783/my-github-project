@@ -1,1 +1,1 @@
-Line 1 from branch-X
+Line 1 resolved
